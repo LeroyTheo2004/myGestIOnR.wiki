@@ -25,9 +25,11 @@ Voici les paramètres possibles dans gestion du parc :
       - Adresse IP
       - Masque
       - Type  ( machine, switch, serveur)
+
 Il est également possible de voir l’ensemble des informations ou bien seulement celles que vous désirez.
       
     • L’ajout de données
+
 L’ajout des données correspond à celle que nous pouvons consulter.
 
     • La suppression des données
