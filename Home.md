@@ -16,9 +16,11 @@ Je vais vous présenter les fonctionnalités du programme myGestIOnR.
 
 Les choix durant la partie installation :
 
->* Création d'une base de données avec le nom de votre choix
+    • Création d'une base de données avec le nom de BDD de votre choix
 
+    • Création d'un utilisateur SQL si vous le souhaitez
 
+    • Message qui demande si vous êtes un serveur ou une machine
 
 Les choix possibles dans gestion du parc : 
 
