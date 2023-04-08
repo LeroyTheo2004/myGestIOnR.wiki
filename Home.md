@@ -24,22 +24,18 @@ Les choix durant la partie installation :
 
 Les choix possibles dans gestion du parc : 
 
-Voir l’ensemble des informations ou bien seulement celles que vous désirez :
-
-    • Consulter des données
+    • Consulter les données de la base de données
       - Le nom de la machine
       - Adresse Mac
       - Adresse IP
       - Masque
       - Type  ( machine, switch, serveur)
-
-Ajouter, supprimer et modifier des informations que vous souhaitez directement dans la base de données :
       
-    • Ajouter des données
+    • Ajouter des données de la base de données
 
-    • Supprimer des données
+    • Supprimer des données de la base de données
 
-    • Modifier des données
+    • Modifier des données de la base de données
 
 
 Les outils possibles dans Outils réseau : 
