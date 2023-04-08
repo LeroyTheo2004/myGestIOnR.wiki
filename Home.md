@@ -7,17 +7,20 @@ L’objectif est donc de pouvoir gagner du temps pour la gestion de son parc inf
 
 ## Commencer lancer le projet ?
 
-Pour lancer le projet, il faut souplement télécharger le fichier qui correspond à la gestion du parc informatique.
-Par la suite il vous suffit d’aller directement dans le dossier via le terminal et ainsi l’exécuter avec la commande «./myGest_IOnR»
+Pour lancer le projet, il faut souplement télécharger le dossier que j'ai publié dans mon GitHub et ensuite, il vous suffit d’aller directement dans le dossier myGest_IOnR via le terminal et ainsi l’exécuter avec la commande «./myGestIOnR.sh»
 
 
 ### Description
 
-Je vais vous présenter les fonctionnalités possibles grâce à ce gestionnaire de l’inventaire du parc informatique.
-Il vous suffit d’écrire le chiffre 1 pour accéder au serveur et 0 pour le client.
+Je vais vous présenter les fonctionnalités du programme myGestIOnR.
+
+Les choix durant la partie installation :
+
+>* Création d'une base de données avec le nom de votre choix
 
 
-Voici les paramètres possibles dans gestion du parc : 
+
+Les choix possibles dans gestion du parc : 
 
 Voir l’ensemble des informations ou bien seulement celles que vous désirez :
 
@@ -37,7 +40,7 @@ Ajouter, supprimer et modifier des informations que vous souhaitez directement d
     • Modifier des données
 
 
-Voici les paramètres possibles dans Outils réseau : 
+Les outils possibles dans Outils réseau : 
 
     • Tester une IP
       
@@ -56,7 +59,7 @@ Maréchal Thonny et Tafroukte Noam m’ont accompagné sur ce projet.
 
 Pour commencer nous avons créé un trello pour savoir qui devait faire quoi.
 
-### Voici les tâches réparties
+### Les tâches réparties
 
     • Partie 1,4,5 : Maréchal Thonny
     • Partie 2,4,5 : Leroy Théo
@@ -69,19 +72,17 @@ Cette mission consiste à créer une base de données pour pouvoir ainsi créer,
 ### Partie 2 – Outils réseau 
 
 Cette mission avait pour but de pouvoir offrir des éléments qui seront utiles pour les techniciens réseaux. 
-Ce sont donc, des petits scripts en Bash qui ont été conçus afin de pouvoir tester une IP, un port TCP.
-Puis, un outil permettant de générer un .txt depuis la base de données.
-Et pour finir cette partie, c’est la consultation des IP actives pour les tester.
+Ce sont donc des petits scripts en Bash qui ont été conçus afin de tester une IP, un port TCP, générer un .txt depuis la base de données et pour finir consulter les IP actives ou non de la base de données.
 
 ### Partie 3 – Installateur
 
 Ici c’est l’installation des paquets au bon fonctionnement des scripts.
-De ce fait, au lancement du fichier.sh MyGestIOnR.sh il y aura une installation automatique des paquets.
+De ce fait, au lancement du MyGestIOnR.sh, il y aura une installation automatique des paquets.
 
 ### Partie 4 – Ajout de fonctionnalités
 
-Par la suite, nous avons ajouté le fait de pouvoir tester le DNS dans outils réseau.
+Par la suite, nous avons ajouté l'option tester un DNS dans outils réseau.
 
 ### Partie 5 – Gestion des versions et publications
 
-Cette partie consiste à la création d'un profil GitHub en publique afin de publier notre projet avec une présentation de celui-ci.
+Cette partie consiste à la création d'un profil GitHub afin de publier notre projet, avec une présentation complète.
