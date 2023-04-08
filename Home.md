@@ -19,6 +19,8 @@ Il vous suffit d’écrire le chiffre 1 pour accéder au serveur et 0 pour le cl
 
 Voici les paramètres possibles dans gestion du parc : 
 
+Voir l’ensemble des informations ou bien seulement celles que vous désirez :
+
     • Consulter des données
       - Le nom de la machine
       - Adresse Mac
@@ -26,15 +28,13 @@ Voici les paramètres possibles dans gestion du parc :
       - Masque
       - Type  ( machine, switch, serveur)
 
-Il est également possible de voir l’ensemble des informations ou bien seulement celles que vous désirez.
+Ajouter, supprimer et modifier des informations que vous souhaitez directement dans la base de données :
       
-    • L’ajout de données
+    • Ajouter des données
 
-L’ajout des données correspond à celle que nous pouvons consulter.
+    • Supprimer des données
 
-    • La suppression des données
-
-    • La modification est également possible.
+    • Modifier des données
 
 
 Voici les paramètres possibles dans Outils réseau : 
@@ -42,12 +42,12 @@ Voici les paramètres possibles dans Outils réseau :
     • Tester une IP
       
     • Tester un port TCP
-
-    • Tester un DNS
       
     • Consulter les IP actives
       
     • Générer un .txt depuis la base de données
+
+    • Tester un DNS
 
 Répartition des tâches :
 
