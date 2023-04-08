@@ -50,14 +50,11 @@ Les outils possibles dans Outils réseau :
 
     • Tester un DNS
 
-Répartition des tâches :
+### Répartition des tâches :
 
-Pour pouvoir réaliser le projet nous nous sommes répartis les tâches car je n’étais pas seul. 
-Maréchal Thonny et Tafroukte Noam m’ont accompagné sur ce projet.
+Pour pouvoir réaliser le projet nous nous sommes répartis les tâches car je n’étais pas seul, Maréchal Thonny et Tafroukte Noam m’ont accompagné sur ce projet et ensuite nous avons créé un Trello pour savoir qui devait faire quoi dans le projet.
 
-Pour commencer nous avons créé un trello pour savoir qui devait faire quoi.
-
-### Les tâches réparties
+Les tâches réparties :
 
     • Partie 1,4,5 : Maréchal Thonny
     • Partie 2,4,5 : Leroy Théo
